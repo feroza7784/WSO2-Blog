@@ -1,4 +1,5 @@
-Understanding WSO2 API Manager
+# Understanding WSO2 API Manager
+
 Introduction
 
 In modern software development, different applications need to communicate with each other. This communication usually happens through APIs (Application Programming Interfaces). As organizations build more digital services, managing APIs becomes very important for security, performance, and scalability.
